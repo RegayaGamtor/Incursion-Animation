@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "id.incursion.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CameraMixin", "HudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

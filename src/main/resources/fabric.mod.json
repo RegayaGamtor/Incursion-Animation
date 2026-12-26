@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "incursion",
+  "version": "${version}",
+  "name": "Incursion: The Last Light",
+  "description": "Animasi sinematik Incursion di dalam world. Tekan I.",
+  "environment": "client",
+  "entrypoints": { "client": ["id.incursion.IncursionClient"] },
+  "mixins": ["incursion.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
