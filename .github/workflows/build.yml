@@ -9,9 +9,8 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
-      - run: unzip -o *.zip
-      - run: cd Incursion && chmod +x gradlew && ./gradlew build
+      - run: chmod +x gradlew && ./gradlew build
       - uses: actions/upload-artifact@v7
         with:
           name: incursion-mod
-          path: Incursion/build/libs/*.jar
+          path: build/libs/*.jar
